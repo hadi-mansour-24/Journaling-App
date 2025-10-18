@@ -1,0 +1,16 @@
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.landingForm.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.MyJournals.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.JournalEntryForm.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.LoginForm.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.Properties.Resources.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.RegisterForm.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.StatsForm.resources
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\JournalingApp\bin\Debug\JournalingApp.exe.config
+C:\Users\Admin\source\repos\JournalingApp\bin\Debug\JournalingApp.exe
+C:\Users\Admin\source\repos\JournalingApp\bin\Debug\JournalingApp.pdb
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.exe
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.pdb
+C:\Users\Admin\source\repos\JournalingApp\obj\Debug\JournalingApp.exe.config
